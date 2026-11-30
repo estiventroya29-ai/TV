@@ -1,0 +1,31 @@
+#EXTM3U
+
+#EXTINF:-1 tvg-id="ECUAVISA" tvg-logo="https://imgur.com" group-title="Ecuador",Ecuavisa Internacional
+https://cloudfront.net
+
+#EXTINF:-1 tvg-id="TC" tvg-logo="https://imgur.com" group-title="Ecuador",TC Television
+https://akamaized.net
+
+#EXTINF:-1 tvg-id="TELESUR" tvg-logo="https://wikimedia.org" group-title="Noticias",teleSUR
+https://ultrabase.net
+
+#EXTINF:-1 tvg-id="DW" tvg-logo="https://wikimedia.org" group-title="Noticias",DW Español
+https://akamaized.net
+
+#EXTINF:-1 tvg-id="FRANCE24" tvg-logo="https://wikimedia.org" group-title="Noticias",France 24 Español
+https://france24.com
+
+#EXTINF:-1 tvg-id="RT" tvg-logo="https://wikimedia.org" group-title="Noticias",RT en Español
+https://rttv.com
+
+#EXTINF:-1 tvg-id="EURONEWS" tvg-logo="https://wikimedia.org" group-title="Noticias",Euronews Español
+https://wurl.tv
+
+#EXTINF:-1 tvg-id="REDBULL" tvg-logo="https://wikimedia.org" group-title="Deportes",Red Bull TV
+https://akamaized.net
+
+#EXTINF:-1 tvg-id="CANAL_EXTRA_1" tvg-logo="" group-title="Mis Canales",Nombre de tu Canal 1
+https://PEGA_AQUI_EL_ENLACE_DEL_CANAL.m3u8
+
+#EXTINF:-1 tvg-id="CANAL_EXTRA_2" tvg-logo="" group-title="Mis Canales",Nombre de tu Canal 2
+https://PEGA_AQUI_EL_ENLACE_DEL_CANAL.m3u8

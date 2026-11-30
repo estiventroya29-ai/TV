@@ -23,9 +23,3 @@ https://wurl.tv
 
 #EXTINF:-1 tvg-id="REDBULL" tvg-logo="https://wikimedia.org" group-title="Deportes",Red Bull TV
 https://akamaized.net
-
-#EXTINF:-1 tvg-id="CANAL_EXTRA_1" tvg-logo="" group-title="Mis Canales",Nombre de tu Canal 1
-https://PEGA_AQUI_EL_ENLACE_DEL_CANAL.m3u8
-
-#EXTINF:-1 tvg-id="CANAL_EXTRA_2" tvg-logo="" group-title="Mis Canales",Nombre de tu Canal 2
-https://PEGA_AQUI_EL_ENLACE_DEL_CANAL.m3u8
